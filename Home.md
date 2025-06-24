@@ -1,1 +1,1 @@
-Welcome to the avm-terraform-governance wiki!
+This wiki is used to store data for the repository sync process.
